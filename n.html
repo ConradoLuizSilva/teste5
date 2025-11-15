@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio Rubro-Negro (HTML Puro)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            /* Preto */
+            color: #ffffff;
+            /* Branco */
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        .scene {
+            border: 3px solid #ff0000;
+            /* Vermelho */
+            padding: 25px;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            background-color: #1a1a1a;
+            /* Cinza Escuro/Quase Preto */
+            box-shadow: 0 4px 10px rgba(255, 0, 0, 0.4);
+        }
+
+        h1 {
+            color: #ffcc00;
+            /* Dourado/Amarelo para destaque de título */
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ff0000;
+            padding-bottom: 10px;
+            color: #ff4500;
+            /* Vermelho Laranja */
+        }
+
+        a {
+            display: block;
+            background-color: #ff0000;
+            /* Vermelho Principal */
+            color: #ffffff;
+            padding: 12px 20px;
+            margin: 10px 0;
+            text-decoration: none;
+            border-radius: 6px;
+            border: 1px solid #ffffff;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        a:hover {
+            background-color: #cc0000;
+            /* Vermelho mais escuro no hover */
+            color: #ffffff;
+            border-color: #ffcc00;
+        }
+
+        .fail {
+            color: #ffffff;
+            background-color: #444;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .victory {
+            color: #ffcc00;
+            background-color: #ff0000;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.4em;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🏆 O Desafio do Título Rubro-Negro 🏆</h1>
+
+    <div id="vestiario" class="scene">
+        <h2>O Vestiário</h2>
+        <p>Você é o capitão do time e está prestes a entrar em campo para a final do campeonato. O placar agregado está
+            empatado. Você tem a opção de dar um discurso motivacional ou se concentrar em revisar a tática no quadro.
+        </p>
+
+        <p>Qual a sua decisão?</p>
+
+        <a href="#discurso">Fazer um discurso para inflamar o time.</a>
+        <a href="#tatica">Revisar a tática ofensiva e defensiva.</a>
+    </div>
+
+    <div id="discurso" class="scene">
+        <h2>O Grito de Guerra</h2>
+        <p>Você dá um discurso apaixonado, falando sobre a história do clube e a força da torcida. O time entra em campo
+            com garra, mas esquece o posicionamento tático nos primeiros minutos.</p>
+
+        <p>O adversário marca um gol rápido. Agora, você precisa de um gol para empatar. O lateral-direito avança e
+            precisa de um passe.</p>
+
+        <a href="#cruzamento">Tentar um cruzamento arriscado para a área.</a>
+        <a href="#toque-meio">Tocar a bola para o meio-campo para reorganizar.</a>
+    </div>
+
+    <div id="tatica" class="scene">
+        <h2>A Tática Perfeita</h2>
+        <p>Você revisa a tática e entra em campo com o time organizado e focado. Aos 30 minutos, o zagueiro adversário
+            comete um erro de posicionamento e abre um espaço no meio-campo.</p>
+
+        <p>O que você faz com a bola dominada?</p>
+
+        <a href="#lancamento">Fazer um lançamento longo para o atacante isolado.</a>
+        <a href="#drible">Tentar um drible e avançar pessoalmente.</a>
+    </div>
+
+    <div id="cruzamento" class="scene">
+        <h2>O Erro no Passe</h2>
+        <p>Você tenta um cruzamento, mas ele é facilmente interceptado pelo zagueiro adversário. O contra-ataque é
+            rápido, e o time toma o segundo gol.</p>
+
+        <p class="fail">Fim de Jogo: Você perdeu a final por 2 a 0. O desespero cobrou seu preço.</p>
+
+        <a href="#vestiario">Recomeçar o desafio.</a>
+    </div>
+
+    <div id="toque-meio" class="scene">
+        <h2>A Reorganização</h2>
+        <p>Você toca para o meio-campo, e o time consegue acalmar o jogo e se reorganizar. Aos 45 minutos do segundo
+            tempo, você ganha um escanteio decisivo.</p>
+
+        <p>Qual tipo de cobrança você fará?</p>
+
+        <a href="#escanteio-curto">Cobrança curta para tentar um drible e um chute de longe.</a>
+        <a href="#escanteio-area">Cobrança alta e fechada na cabeça do zagueiro.</a>
+    </div>
+
+    <div id="lancamento" class="scene">
+        <h2>O Passe de Gênio</h2>
+        <p>Você lança a bola perfeitamente no pé do atacante. Ele domina e chuta forte, sem chance para o goleiro.
+            **GOOOOOL!** O estádio explode!</p>
+
+        <p>O jogo vai para a prorrogação. O que fazer no intervalo?</p>
+
+        <a href="#prorrogacao">Manter a tática e mandar o time descansar.</a>
+    </div>
+
+    <div id="drible" class="scene">
+        <h2>O Drible Excessivo</h2>
+        <p>Você tenta o drible, mas é desarmado no meio-campo. O adversário parte para o contra-ataque com campo aberto
+            e marca o gol.</p>
+
+        <p class="fail">Fim de Jogo: A individualidade custou o título. Derrota por 1 a 0.</p>
+
+        <a href="#vestiario">Recomeçar o desafio.</a>
+    </div>
+
+    <div id="escanteio-curto" class="scene">
+        <h2>O Lance Inteligente, mas Lento</h2>
+        <p>Você faz a cobrança curta, mas a defesa adversária fecha a marcação rapidamente e rouba a bola. O árbitro
+            apita o fim do jogo.</p>
+
+        <p class="fail">Fim de Jogo: O jogo terminou empatado e o título foi decidido nos pênaltis. Você perdeu por 5 a
+            4.</p>
+
+        <a href="#vestiario">Recomeçar o desafio.</a>
+    </div>
+
+    <div id="escanteio-area" class="scene">
+        <h2>O Gol de Cabeça!</h2>
+        <p>Você cobra o escanteio alto e fechado. O zagueiro sobe mais alto que todos e cabeceia forte no canto do
+            goleiro. **GOOOOOL!** O apito final soa!</p>
+
+        <p class="victory">🏆 É CAMPEÃO! A TÁTICA E A GARRA VENCERAM! 🏆</p>
+
+        <a href="#vestiario">Celebrar e recomeçar!</a>
+    </div>
+
+    <div id="prorrogacao" class="scene">
+        <h2>Prorrogação de Ouro</h2>
+        <p>O time descansa e volta focado. Nos 10 minutos da prorrogação, seu meio-campista lança um chute inesperado de
+            fora da área. A bola entra no ângulo!</p>
+
+        <p class="victory">🏆 É CAMPEÃO! VITÓRIA DECISIVA NA PRORROGAÇÃO! 🏆</p>
+
+        <a href="#vestiario">Celebrar e recomeçar!</a>
+    </div>
+
+</body>
+
+</html>
